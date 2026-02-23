@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPJ Cream | Reveal Your Natural Radiance</title>
+    <meta name="description" content="Get glowing, healthy skin with SPJ Cream. The ultimate premium skincare solution.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./css/style.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: {
+                            DEFAULT: '#D4AF37',
+                            light: '#F9F1D8',
+                            dark: '#AA8C2C',
+                        },
+                        cream: '#FDFBF7',
+                        darkline: '#2C2C2C',
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-cream text-gray-800 font-sans antialiased overflow-x-hidden">
+
+    <!-- Navbar -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-transparent py-4 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html" class="font-serif text-3xl font-bold tracking-wider">
+                        SPJ <span class="text-gold">Cream</span>
+                    </a>
+                </div>
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html" class="hover:text-gold transition-colors font-medium">Home</a>
+                    <a href="about.html" class="hover:text-gold transition-colors font-medium">About</a>
+                    <a href="index.html#benefits" class="hover:text-gold transition-colors font-medium">Benefits</a>
+                    <a href="index.html#testimonials" class="hover:text-gold transition-colors font-medium">Reviews</a>
+                    <a href="order.html" class="bg-gold text-white px-6 py-2 rounded-full font-medium hover:bg-gold-dark transition-all transform hover:scale-105 shadow-lg">Order Now</a>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white text-gray-800 shadow-xl absolute w-full left-0 top-full">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 flex flex-col items-center">
+                <a href="index.html" class="block px-3 py-2 text-base font-medium hover:text-gold">Home</a>
+                <a href="about.html" class="block px-3 py-2 text-base font-medium hover:text-gold">About</a>
+                <a href="index.html#benefits" class="block px-3 py-2 text-base font-medium hover:text-gold">Benefits</a>
+                <a href="order.html" class="block px-8 py-3 mt-4 text-base font-medium bg-gold text-white rounded-full">Order Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?q=80&w=2000&auto=format&fit=crop" alt="Premium Skincare" class="w-full h-full object-cover object-center filter brightness-50">
+        </div>
+        <div class="relative z-10 text-center px-4 max-w-4xl mx-auto mt-16 animate-fade-in-up">
+            <h4 class="text-gold uppercase tracking-[0.2em] font-medium mb-4 text-sm md:text-base">Experience Luxury Skincare</h4>
+            <h1 class="text-4xl md:text-6xl lg:text-7xl font-serif text-white font-bold mb-6 leading-tight">
+                Unlock Your Natural <br><span class="text-gold italic">Radiance</span>
+            </h1>
+            <p class="text-gray-200 text-lg md:text-xl mb-10 max-w-2xl mx-auto font-light">
+                SPJ Cream is perfectly crafted to rejuvenate your skin, giving you that flawless, youthful glow you've always desired.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="order.html" class="bg-gold hover:bg-gold-dark text-white px-8 py-4 rounded-full font-medium transition-all transform hover:-translate-y-1 shadow-[0_10px_20px_rgba(212,175,55,0.3)]">
+                    Get SPJ Cream Now
+                </a>
+                <a href="about.html" class="bg-transparent border border-white text-white hover:bg-white hover:text-gray-900 px-8 py-4 rounded-full font-medium transition-all">
+                    Discover The Secret
+                </a>
+            </div>
+        </div>
+        
+        <!-- Scroll indicator -->
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 flex flex-col items-center animate-bounce z-10">
+            <span class="text-white text-xs tracking-widest uppercase mb-2">Scroll</span>
+            <i class="fas fa-chevron-down text-white text-sm"></i>
+        </div>
+    </header>
+
+    <!-- Features/Benefits Section -->
+    <section id="benefits" class="py-24 bg-cream">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-serif text-darkline font-bold mb-4">Why Choose SPJ Cream?</h2>
+                <div class="w-24 h-1 bg-gold mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto">Our advanced formula penetrates deep to repair, hydrate, and illuminate your skin from within. A true miracle in a jar.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <!-- Feature 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-shadow duration-300 text-center group border border-gray-100">
+                    <div class="w-20 h-20 bg-gold-light rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-gold transition-colors duration-300">
+                        <i class="fas fa-droplet text-gold text-3xl group-hover:text-white transition-colors"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 font-serif text-darkline">Deep Hydration</h3>
+                    <p class="text-gray-600">Locks in moisture for 24 hours, preventing dryness and keeping your skin plump and soft.</p>
+                </div>
+                
+                <!-- Feature 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-shadow duration-300 text-center group border border-gray-100">
+                    <div class="w-20 h-20 bg-gold-light rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-gold transition-colors duration-300">
+                        <i class="fas fa-leaf text-gold text-3xl group-hover:text-white transition-colors"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 font-serif text-darkline">100% Natural</h3>
+                    <p class="text-gray-600">Crafted with pure organic extracts and vitamins that nourish the skin without harmful chemicals.</p>
+                </div>
+                
+                <!-- Feature 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-shadow duration-300 text-center group border border-gray-100">
+                    <div class="w-20 h-20 bg-gold-light rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-gold transition-colors duration-300">
+                        <i class="fas fa-star text-gold text-3xl group-hover:text-white transition-colors"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 font-serif text-darkline">Anti-Aging Glow</h3>
+                    <p class="text-gray-600">Reduces fine lines, wrinkles, and dark spots, giving you a youthful and vibrant complexion.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Showcase Section -->
+    <section class="py-24 bg-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <!-- Image side -->
+                <div class="w-full lg:w-1/2 relative group">
+                    <div class="absolute -inset-4 bg-gradient-to-r from-gold to-yellow-200 rounded-full opacity-20 group-hover:opacity-40 blur-2xl transition duration-500"></div>
+                    <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=800&auto=format&fit=crop" alt="SPJ Cream Jar" class="relative rounded-2xl shadow-2xl object-cover h-[500px] w-full transform group-hover:scale-[1.02] transition duration-500">
+                </div>
+                
+                <!-- Text side -->
+                <div class="w-full lg:w-1/2 space-y-8">
+                    <h4 class="text-gold uppercase tracking-widest font-medium">The Signature Formula</h4>
+                    <h2 class="text-4xl md:text-5xl font-serif text-darkline font-bold leading-tight">
+                        Transform Your Skin Over Night
+                    </h2>
+                    <p class="text-gray-600 text-lg leading-relaxed">
+                        Meticulously formulated by top dermatologists, SPJ Cream combines the power of nature and science. Feel the luxurious texture melt into your skin, providing instant nourishment and a long-lasting radiant glow.
+                    </p>
+                    
+                    <ul class="space-y-4">
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-gold mr-3 text-xl"></i>
+                            <span class="text-gray-700 font-medium">Suitable for all skin types</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-gold mr-3 text-xl"></i>
+                            <span class="text-gray-700 font-medium">Visible results in just 7 days</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-gold mr-3 text-xl"></i>
+                            <span class="text-gray-700 font-medium">Cruelty-free & Vegan formula</span>
+                        </li>
+                    </ul>
+                    
+                    <div class="pt-4">
+                        <a href="about.html" class="inline-flex items-center text-gold hover:text-gold-dark font-semibold text-lg transition-colors group">
+                            Learn more about our ingredients 
+                            <i class="fas fa-arrow-right ml-2 transform group-hover:translate-x-2 transition-transform"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="py-24 bg-cream">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h4 class="text-gold uppercase tracking-widest font-medium mb-2">Real Results</h4>
+                <h2 class="text-3xl md:text-5xl font-serif text-darkline font-bold mb-4">Loved by Thousands</h2>
+                <div class="w-24 h-1 bg-gold mx-auto"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Review 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-md border border-gray-100">
+                    <div class="flex text-gold mb-4">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6 italic">"Pattama cream ekak! Since using SPJ Cream, my skin feels so soft and glowing. Everyone asks me my secret. Highly recommended!"</p>
+                    <div class="flex items-center">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="User" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold text-darkline">Sanduni P.</h4>
+                            <p class="text-sm text-gray-500">Verified Buyer</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Review 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-md border border-gray-100">
+                    <div class="flex text-gold mb-4">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6 italic">"I have tried so many expensive brands, but SPJ Cream works like magic. My dark spots faded completely in two weeks. Supiri!"</p>
+                    <div class="flex items-center">
+                        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="User" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold text-darkline">Nethmi W.</h4>
+                            <p class="text-sm text-gray-500">Verified Buyer</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Review 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-md border border-gray-100">
+                    <div class="flex text-gold mb-4">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6 italic">"Absolutely love the texture and the fragrance is divine. Leaves no sticky feeling at all. Will definitely buy again."</p>
+                    <div class="flex items-center">
+                        <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="User" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold text-darkline">Dilini N.</h4>
+                            <p class="text-sm text-gray-500">Verified Buyer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-20 relative bg-darkline overflow-hidden">
+        <div class="absolute inset-0 opacity-20">
+            <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?q=80&w=2000&auto=format&fit=crop" class="w-full h-full object-cover" alt="Background">
+        </div>
+        <div class="relative z-10 max-w-4xl mx-auto px-4 text-center text-white">
+            <h2 class="text-4xl md:text-5xl font-serif font-bold mb-6">Ready for Flawless Skin?</h2>
+            <p class="text-xl text-gray-300 mb-10 max-w-2xl mx-auto">Join the revolution of natural beauty. Order your SPJ Cream today and enjoy a special 20% discount on your first purchase.</p>
+            <a href="order.html" class="inline-block bg-gold hover:bg-gold-light hover:text-darkline text-white px-10 py-4 rounded-full font-bold text-lg transition-all transform hover:scale-105 shadow-[0_0_20px_rgba(212,175,55,0.4)]">
+                Claim Your Discount Now
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-16 pb-8 border-t-4 border-gold">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <!-- Branding -->
+                <div class="col-span-1 md:col-span-2">
+                    <a href="index.html" class="font-serif text-3xl font-bold tracking-wider block mb-4">
+                        SPJ <span class="text-gold">Cream</span>
+                    </a>
+                    <p class="text-gray-400 mb-6 max-w-md">The secret to a youthful, glowing, and radiant skin. Premium skincare made with love.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-gold transition-colors"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-gold transition-colors"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-gold transition-colors"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-bold mb-4 border-b border-gray-700 pb-2 inline-block">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-gold transition-colors">Home</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-gold transition-colors">About Story</a></li>
+                        <li><a href="index.html#benefits" class="text-gray-400 hover:text-gold transition-colors">Benefits</a></li>
+                        <li><a href="order.html" class="text-gray-400 hover:text-gold transition-colors">Shop Now</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact info -->
+                <div>
+                    <h4 class="text-lg font-bold mb-4 border-b border-gray-700 pb-2 inline-block">Contact</h4>
+                    <ul class="space-y-4 text-gray-400">
+                        <li class="flex items-start"><i class="fas fa-map-marker-alt mt-1 mr-3 text-gold"></i> 123 Beauty Ave, Colombo 03, Sri Lanka</li>
+                        <li class="flex items-center"><i class="fas fa-phone mr-3 text-gold"></i> +94 77 123 4567</li>
+                        <li class="flex items-center"><i class="fas fa-envelope mr-3 text-gold"></i> hello@spjcream.lk</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-500 text-sm flex flex-col md:flex-row justify-between items-center">
+                <p>&copy; 2024 SPJ Cream. All rights reserved.</p>
+                <div class="mt-4 md:mt-0 space-x-4">
+                    <a href="#" class="hover:text-white">Privacy Policy</a>
+                    <a href="#" class="hover:text-white">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Scripts -->
+    <script src="./js/main.js"></script>
+</body>
+</html>

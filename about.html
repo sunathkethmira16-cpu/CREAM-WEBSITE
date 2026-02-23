@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About SPJ Cream | Our Story</title>
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./css/style.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: {
+                            DEFAULT: '#D4AF37',
+                            light: '#F9F1D8',
+                            dark: '#AA8C2C',
+                        },
+                        cream: '#FDFBF7',
+                        darkline: '#2C2C2C',
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-cream text-gray-800 font-sans antialiased">
+
+    <!-- Navbar (Solid Variation) -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-white shadow-md py-4 text-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html" class="font-serif text-3xl font-bold tracking-wider">
+                        SPJ <span class="text-gold">Cream</span>
+                    </a>
+                </div>
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html" class="hover:text-gold transition-colors font-medium">Home</a>
+                    <a href="about.html" class="text-gold font-semibold transition-colors">About</a>
+                    <a href="index.html#benefits" class="hover:text-gold transition-colors font-medium">Benefits</a>
+                    <a href="index.html#testimonials" class="hover:text-gold transition-colors font-medium">Reviews</a>
+                    <a href="order.html"
+                        class="bg-gold text-white px-6 py-2 rounded-full font-medium hover:bg-gold-dark transition-all transform hover:scale-105 shadow">Order
+                        Now</a>
+                </div>
+                <!-- Mobile button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="focus:outline-none text-gray-800">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white text-gray-800 shadow-xl absolute w-full left-0 top-full">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 flex flex-col items-center">
+                <a href="index.html" class="block px-3 py-2 text-base font-medium hover:text-gold">Home</a>
+                <a href="about.html" class="block px-3 py-2 text-base font-medium text-gold">About</a>
+                <a href="index.html#benefits" class="block px-3 py-2 text-base font-medium hover:text-gold">Benefits</a>
+                <a href="order.html"
+                    class="block px-8 py-3 mt-4 text-base font-medium bg-gold text-white rounded-full">Order Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="pt-32 pb-16 bg-gradient-to-br from-gold-light to-cream">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-6xl font-serif font-bold text-darkline mb-4 animate-fade-in-up">The SPJ Story
+            </h1>
+            <p class="text-gray-600 max-w-2xl mx-auto text-lg">Purity, efficacy, and luxury combined into a single jar.
+                Discover the magic behind our formula.</p>
+        </div>
+    </div>
+
+    <!-- Content Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-serif text-darkline font-bold mb-6">Born from Nature, Perfected
+                        by Science</h2>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        The journey of SPJ Cream began with a simple mission: to create a skincare product that truly
+                        works without compromising on ingredient quality. We sourced the finest natural ingredients from
+                        around the world to craft a formula that respects the skin's natural balance.
+                    </p>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        After years of research and dermatological testing, we formulated the perfect blend. SPJ Cream
+                        penetrates deep into the dermal layers to repair damage from UV rays, pollution, and aging. It's
+                        not just a cream; it's a daily ritual for self-care.
+                    </p>
+
+                    <div class="mt-8 border-l-4 border-gold pl-6 py-2">
+                        <p class="text-xl font-serif italic text-gray-700">"Our philosophy is simple: Everybody deserves
+                            to feel confident and beautiful in their own skin."</p>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="absolute inset-0 bg-gold rounded-full transform translate-x-4 translate-y-4 opacity-20">
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?q=80&w=800&auto=format&fit=crop"
+                        alt="Natural Ingredients" class="relative rounded-2xl shadow-xl w-full h-[500px] object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ingredients -->
+    <section class="py-20 bg-cream">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-serif text-darkline font-bold mb-4">Key Ingredients</h2>
+                <div class="w-24 h-1 bg-gold mx-auto"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md group">
+                    <img src="https://images.unsplash.com/photo-1596464719702-5c91d8481ce7?q=80&w=600&auto=format&fit=crop"
+                        alt="Aloe Vera"
+                        class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="p-6 text-center">
+                        <h3 class="text-xl font-bold font-serif mb-2">Organic Aloe Vera</h3>
+                        <p class="text-gray-600 text-sm">Soothes irritation and provides deep, long-lasting hydration to
+                            the skin cells.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md group">
+                    <img src="https://plus.unsplash.com/premium_photo-1661688647610-ed4d2abefc8d?q=80&w=600&auto=format&fit=crop"
+                        alt="Vitamin C"
+                        class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="p-6 text-center">
+                        <h3 class="text-xl font-bold font-serif mb-2">Vitamin C Complex</h3>
+                        <p class="text-gray-600 text-sm">Brightens the complexion and stimulates collagen production for
+                            firmer skin.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md group">
+                    <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?q=80&w=600&auto=format&fit=crop"
+                        alt="Hyaluronic Acid"
+                        class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="p-6 text-center">
+                        <h3 class="text-xl font-bold font-serif mb-2">Botanical Hyaluronic Acid</h3>
+                        <p class="text-gray-600 text-sm">Plumps the skin naturally, erasing fine lines and providing a
+                            dewy finish.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-16 pb-8 border-t-4 border-gold mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <a href="index.html" class="font-serif text-3xl font-bold tracking-wider block mb-4">
+                SPJ <span class="text-gold">Cream</span>
+            </a>
+            <p class="text-gray-400 mb-8 max-w-md mx-auto">The secret to a youthful, glowing, and radiant skin.</p>
+            <div class="border-t border-gray-800 pt-8 text-gray-500 text-sm">
+                <p>&copy; 2024 SPJ Cream. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./js/main.js"></script>
+</body>
+
+</html>
